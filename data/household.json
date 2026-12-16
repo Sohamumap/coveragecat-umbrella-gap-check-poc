@@ -1,0 +1,4 @@
+{"household": {"state": "TX", "net_worth": 850000, "annual_income": 210000, "teen_driver": true, "pool": true, "dog": true},
+ "policies": {"auto": {"bi_per_person": 100000, "bi_per_accident": 300000, "pd": 100000},
+              "home": {"liability": 300000},
+              "other_vehicles": [{"type": "boat", "liability": 100000}]}}
